@@ -1,0 +1,28 @@
+{
+  "roots": [
+    "dijkstra_lab"
+  ],
+  "packages": [
+    {
+      "name": "dijkstra_lab",
+      "version": "1.0.0",
+      "dependencies": [
+        "collection"
+      ],
+      "devDependencies": [
+        "lints"
+      ]
+    },
+    {
+      "name": "lints",
+      "version": "2.1.1",
+      "dependencies": []
+    },
+    {
+      "name": "collection",
+      "version": "1.19.1",
+      "dependencies": []
+    }
+  ],
+  "configVersion": 1
+}
