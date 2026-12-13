@@ -1,0 +1,8 @@
+Dijkstra Lab - cross-validation
+
+[PASS] python vs floyd-warshall oracle: 100/100 pairs match
+[PASS] reconstructed paths valid: 100/100 paths valid
+[PASS] dart vs oracle: 100/100 pairs match
+[SKIP] cpp vs oracle: no C++ toolchain on this machine
+
+RESULT: PASS
